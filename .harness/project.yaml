@@ -1,0 +1,28 @@
+version: 1
+run:
+  defaultRecipe: dev
+  recipes:
+    - id: dev
+      adapter: node
+      command: pnpm
+      args:
+        - dev
+      preview:
+        expectPort: true
+        port: 3100
+    - id: api
+      adapter: node
+      command: pnpm
+      args:
+        - dev:api
+      preview:
+        expectPort: true
+        port: 4000
+    - id: web
+      adapter: node
+      command: pnpm
+      args:
+        - dev:web
+      preview:
+        expectPort: true
+        port: 3100

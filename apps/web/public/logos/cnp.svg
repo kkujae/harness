@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60" role="img" aria-label="코딩앤플레이 로고">
+  <!-- 배경 pill -->
+  <rect x="0" y="0" width="200" height="60" rx="12" ry="12" fill="#4f46e5"/>
+  <!-- 아이콘: 코드 브라켓 -->
+  <text x="14" y="42" font-family="monospace" font-size="28" font-weight="bold" fill="#a5b4fc">&lt;/&gt;</text>
+  <!-- 브랜드명 -->
+  <text x="68" y="26" font-family="'Noto Sans KR', sans-serif" font-size="11" font-weight="600" fill="#c7d2fe">코딩앤플레이</text>
+  <text x="68" y="44" font-family="'Noto Sans KR', sans-serif" font-size="13" font-weight="700" fill="#ffffff">CnP Academy</text>
+</svg>

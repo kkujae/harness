@@ -1,0 +1,13 @@
+Scope: 2 of 4 workspace projects
+apps/api dev$ nest start --watch
+apps/web dev$ next dev --port 3100
+apps/web dev:   ▲ Next.js 14.2.35
+apps/web dev:   - Local:        http://localhost:3100
+apps/web dev:   - Environments: .env.local
+apps/web dev:  ✓ Starting...
+apps/web dev:  ✓ Ready in 11.5s
+apps/web dev:  ○ Compiling /src/middleware ...
+apps/web dev:  ✓ Compiled /src/middleware in 7s (72 modules)
+apps/api dev: [2J[3J[H[[90mAM 11:45:51[0m] Starting compilation in watch mode...
+apps/web dev:  ○ Compiling / ...
+apps/api dev: Failed

@@ -1,0 +1,1 @@
+$ pnpm -r --parallel --filter api --filter web dev

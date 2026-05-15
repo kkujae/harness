@@ -1,0 +1,338 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ─── Enums ───────────────────────────────────────────────────────────────────
+
+enum Role {
+  STUDENT
+  PARENT
+  INSTRUCTOR
+  ADMIN
+}
+
+enum Level {
+  BEGINNER
+  ELEMENTARY
+  INTERMEDIATE
+  ADVANCED
+  EXPERT
+}
+
+enum CourseType {
+  SHORT
+  REGULAR
+  INTENSIVE
+}
+
+enum CohortStatus {
+  RECRUITING
+  IN_PROGRESS
+  COMPLETED
+}
+
+enum ContentType {
+  VIDEO
+  PDF
+  QUIZ
+  LINK
+}
+
+enum EnrollmentStatus {
+  PENDING
+  TRIAL
+  ACTIVE
+  GRACE
+  SUSPENDED
+  COMPLETED
+  REFUNDED
+}
+
+enum PaymentMethod {
+  CARD
+  BANK_TRANSFER
+  VIRTUAL_ACCOUNT
+}
+
+enum PaymentStatus {
+  PENDING
+  PAID
+  FAILED
+  CANCELLED
+}
+
+enum RefundStatus {
+  REQUESTED
+  APPROVED
+  REJECTED
+  PROCESSED
+}
+
+enum AttendanceStatus {
+  PRESENT
+  LATE
+  ABSENT
+  EXCUSED
+}
+
+enum QuestionType {
+  SINGLE_CHOICE
+  MULTIPLE_CHOICE
+  OX
+  SHORT_ANSWER
+  ESSAY
+}
+
+enum Difficulty {
+  LOW
+  MID
+  HIGH
+}
+
+enum ExamMode {
+  PRACTICE
+  REAL
+}
+
+enum CheatingEventType {
+  TAB_LEAVE
+  FULLSCREEN_EXIT
+  COPY_ATTEMPT
+}
+
+// ─── Models ──────────────────────────────────────────────────────────────────
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String
+  role         Role
+  name         String
+  phone        String
+  brandCode    String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  student       Student?
+  parent        Parent?
+  instructor    Instructor?
+  notifications Notification[]
+}
+
+model Student {
+  userId   String  @unique
+  user     User    @relation(fields: [userId], references: [id])
+  parentId String?
+  parent   Parent? @relation(fields: [parentId], references: [userId])
+  level    Level
+
+  enrollments     Enrollment[]
+  examSubmissions ExamSubmission[]
+  instructorMemos InstructorMemo[]
+}
+
+model Parent {
+  userId String @unique
+  user   User   @relation(fields: [userId], references: [id])
+
+  children Student[]
+}
+
+model Instructor {
+  userId    String @unique
+  user      User   @relation(fields: [userId], references: [id])
+  specialty String
+
+  cohorts         Cohort[]
+  instructorMemos InstructorMemo[]
+}
+
+model Course {
+  id          String     @id @default(uuid())
+  title       String
+  level       Level
+  type        CourseType
+  description String
+  brandCode   String
+
+  cohorts Cohort[]
+}
+
+model Cohort {
+  id           String       @id @default(uuid())
+  courseId     String
+  course       Course       @relation(fields: [courseId], references: [id])
+  instructorId String
+  instructor   Instructor   @relation(fields: [instructorId], references: [userId])
+  cohortNumber Int
+  capacity     Int
+  startDate    DateTime
+  endDate      DateTime
+  status       CohortStatus
+
+  sessions        Session[]
+  enrollments     Enrollment[]
+  exams           Exam[]
+  instructorMemos InstructorMemo[]
+}
+
+model Session {
+  id            String   @id @default(uuid())
+  cohortId      String
+  cohort        Cohort   @relation(fields: [cohortId], references: [id])
+  sessionNumber Int
+  title         String
+  date          DateTime
+
+  contents    Content[]
+  attendances Attendance[]
+}
+
+model Content {
+  id        String      @id @default(uuid())
+  sessionId String
+  session   Session     @relation(fields: [sessionId], references: [id])
+  type      ContentType
+  url       String
+  sortOrder Int
+}
+
+model Enrollment {
+  id         String           @id @default(uuid())
+  studentId  String
+  student    Student          @relation(fields: [studentId], references: [userId])
+  cohortId   String
+  cohort     Cohort           @relation(fields: [cohortId], references: [id])
+  status     EnrollmentStatus
+  enrolledAt DateTime
+  expiresAt  DateTime?
+
+  payments    Payment[]
+  attendances Attendance[]
+
+  @@unique([studentId, cohortId])
+}
+
+model Payment {
+  id              String        @id @default(uuid())
+  enrollmentId    String
+  enrollment      Enrollment    @relation(fields: [enrollmentId], references: [id])
+  amount          Int
+  discountAmount  Int           @default(0)
+  method          PaymentMethod
+  status          PaymentStatus
+  pgTransactionId String?
+  merchantUid     String        @unique
+  createdAt       DateTime      @default(now())
+
+  refunds Refund[]
+}
+
+model Refund {
+  id        String       @id @default(uuid())
+  paymentId String
+  payment   Payment      @relation(fields: [paymentId], references: [id])
+  amount    Int
+  reason    String
+  status    RefundStatus
+  createdAt DateTime     @default(now())
+}
+
+model Attendance {
+  id           String           @id @default(uuid())
+  enrollmentId String
+  enrollment   Enrollment       @relation(fields: [enrollmentId], references: [id])
+  sessionId    String
+  session      Session          @relation(fields: [sessionId], references: [id])
+  status       AttendanceStatus
+  checkedAt    DateTime
+
+  @@unique([enrollmentId, sessionId])
+}
+
+model QuestionBank {
+  id          String       @id @default(uuid())
+  subject     String
+  unit        String
+  difficulty  Difficulty
+  type        QuestionType
+  contentJson Json
+  answerJson  Json
+  tags        String[]
+
+  examQuestions ExamQuestion[]
+}
+
+model Exam {
+  id        String   @id @default(uuid())
+  cohortId  String
+  cohort    Cohort   @relation(fields: [cohortId], references: [id])
+  title     String
+  timeLimit Int
+  mode      ExamMode
+  certType  String?
+
+  examQuestions   ExamQuestion[]
+  examSubmissions ExamSubmission[]
+}
+
+model ExamQuestion {
+  examId     String
+  exam       Exam         @relation(fields: [examId], references: [id])
+  questionId String
+  question   QuestionBank @relation(fields: [questionId], references: [id])
+  sortOrder  Int
+  points     Int
+
+  @@id([examId, questionId])
+}
+
+model ExamSubmission {
+  id          String    @id @default(uuid())
+  examId      String
+  exam        Exam      @relation(fields: [examId], references: [id])
+  studentId   String
+  student     Student   @relation(fields: [studentId], references: [userId])
+  answersJson Json
+  score       Int?
+  startedAt   DateTime
+  submittedAt DateTime?
+
+  cheatingLogs CheatingLog[]
+}
+
+model Notification {
+  id           String   @id @default(uuid())
+  targetUserId String
+  targetUser   User     @relation(fields: [targetUserId], references: [id])
+  type         String
+  title        String
+  body         String
+  isRead       Boolean  @default(false)
+  createdAt    DateTime @default(now())
+}
+
+model InstructorMemo {
+  id           String     @id @default(uuid())
+  instructorId String
+  instructor   Instructor @relation(fields: [instructorId], references: [userId])
+  studentId    String
+  student      Student    @relation(fields: [studentId], references: [userId])
+  cohortId     String
+  cohort       Cohort     @relation(fields: [cohortId], references: [id])
+  content      String
+  createdAt    DateTime   @default(now())
+}
+
+model CheatingLog {
+  id           String            @id @default(uuid())
+  submissionId String
+  submission   ExamSubmission    @relation(fields: [submissionId], references: [id])
+  eventType    CheatingEventType
+  leftAt       DateTime
+  returnedAt   DateTime?
+}

@@ -1,0 +1,114 @@
+Scope: 2 of 4 workspace projects
+apps/web dev$ next dev --port 3100
+apps/api dev$ nest start --watch
+apps/web dev:   ▲ Next.js 14.2.35
+apps/web dev:   - Local:        http://localhost:3100
+apps/web dev:   - Environments: .env.local
+apps/web dev:  ✓ Starting...
+apps/api dev: [2J[3J[H[[90mPM 1:32:03[0m] Starting compilation in watch mode...
+apps/web dev:  ✓ Ready in 20.9s
+apps/web dev:  ○ Compiling /src/middleware ...
+apps/web dev:  ✓ Compiled /src/middleware in 4.6s (72 modules)
+apps/web dev:  ○ Compiling /auth/login ...
+apps/web dev:  ✓ Compiled /auth/login in 23.8s (545 modules)
+apps/web dev:  GET /auth/login 200 in 25418ms
+apps/web dev:  ✓ Compiled in 1838ms (280 modules)
+apps/api dev: [[90mPM 1:32:41[0m] Found 0 errors. Watching for file changes.
+apps/api dev: (node:25576) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+apps/api dev: (Use `node --trace-deprecation ...` to show where the warning was created)
+apps/web dev:  ⚠ Cross origin request detected from 192.168.114.41 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+apps/web dev: Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +188ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +3ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +7ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCourseModule dependencies initialized[39m[38;5;3m +9ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mStudentModule dependencies initialized[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPaymentModule dependencies initialized[39m[38;5;3m +3ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mContentModule dependencies initialized[39m[38;5;3m +8ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAttendanceModule dependencies initialized[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +38ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +17ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/health, GET} route[39m[38;5;3m +2ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/auth}:[39m[38;5;3m +2ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/register, POST} route[39m[38;5;3m +6ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/login, POST} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/refresh, POST} route[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mCourseController {/courses}:[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/courses, POST} route[39m[38;5;3m +5ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/courses, GET} route[39m[38;5;3m +2ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/courses/:id, GET} route[39m[38;5;3m +3ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/courses/:id/cohorts, POST} route[39m[38;5;3m +4ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/courses/:id/cohorts, GET} route[39m[38;5;3m +3ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mStudentController {/students}:[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/students, POST} route[39m[38;5;3m +3ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/students, GET} route[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/students/:id, GET} route[39m[38;5;3m +4ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/students/:id, PATCH} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPaymentController {/payments}:[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/payments, POST} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/payments/my, GET} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/payments, GET} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/payments/:id/refund, POST} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mContentController {/}:[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/sessions/:sessionId/contents, POST} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/sessions/:sessionId/contents, GET} route[39m[38;5;3m +2ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/sessions/:sessionId/contents/reorder, PATCH} route[39m[38;5;3m +2ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/contents/:id, DELETE} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAttendanceController {/attendance}:[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/attendance, POST} route[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/attendance/cohort/:cohortId, GET} route[39m[38;5;3m +3ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/attendance/student/:studentId, GET} route[39m[38;5;3m +5ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:20 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/attendance/:id, PATCH} route[39m[38;5;3m +2ms[39m
+apps/api dev: [32m[Nest] 18204  - [39m2026. 05. 13. PM 1:33:21 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +440ms[39m
+apps/api dev: API server running on http://localhost:4000
+apps/api dev: [2J[3J[H[[90mPM 1:35:28[0m] File change detected. Starting incremental compilation...
+apps/api dev: [[90mPM 1:35:29[0m] Found 0 errors. Watching for file changes.
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +32ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +2ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCourseModule dependencies initialized[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mStudentModule dependencies initialized[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPaymentModule dependencies initialized[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mContentModule dependencies initialized[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAttendanceModule dependencies initialized[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +9ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +5ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/health, GET} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/auth}:[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/register, POST} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/login, POST} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/refresh, POST} route[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mCourseController {/courses}:[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/courses, POST} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/courses, GET} route[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/courses/:id, GET} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/courses/:id/cohorts, POST} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/courses/:id/cohorts, GET} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mStudentController {/students}:[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/students, POST} route[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/students, GET} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/students/:id, GET} route[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/students/:id, PATCH} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPaymentController {/payments}:[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/payments, POST} route[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/payments/my, GET} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/payments, GET} route[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/payments/:id/refund, POST} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mContentController {/}:[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/sessions/:sessionId/contents, POST} route[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/sessions/:sessionId/contents, GET} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/sessions/:sessionId/contents/reorder, PATCH} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/contents/:id, DELETE} route[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAttendanceController {/attendance}:[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/attendance, POST} route[39m[38;5;3m +1ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/attendance/cohort/:cohortId, GET} route[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/attendance/student/:studentId, GET} route[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/attendance/:id, PATCH} route[39m[38;5;3m +0ms[39m
+apps/api dev: [32m[Nest] 16208  - [39m2026. 05. 13. PM 1:35:44 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +120ms[39m
+apps/api dev: API server running on http://localhost:4000
